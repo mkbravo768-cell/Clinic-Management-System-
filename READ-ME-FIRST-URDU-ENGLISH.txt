@@ -1,0 +1,101 @@
+======================================================================
+   PakSoft Advanced Clinic Management System
+   پاک سوفٹ ایڈوانسڈ کلینک مینجمنٹ سسٹم
+   Brand: PakSoft Computers | Owner: MD Muhammad Kamran
+======================================================================
+
+----------------------------------------------------------------------
+  اردو ہدایات (URDU - صرف 3 آسان مراحل)
+----------------------------------------------------------------------
+
+مرحلہ 1: زپ فائل Extract کریں
+  - ڈاؤن لوڈ کی گئی ZIP فائل پر Right Click کریں۔
+  - "Extract All..." پر کلک کریں اور فولڈر کسی محفوظ جگہ پر نکالیں
+    (مثلاً: C:\PakSoftClinic یا Desktop)۔
+  - اہم: ZIP فائل کے اندر سے سیدھا نہ چلائیں، پہلے Extract ضرور کریں۔
+
+مرحلہ 2: پی سی پر انسٹال اور شروع کریں (صرف ایک کلک)
+  - فولڈر کے اندر "INSTALL-AND-RUN.bat" پر Double Click کریں۔
+  - پہلی بار یہ فائل خود بخود:
+      1) اگر Node.js 22 نہ ہو تو اسے خود ڈاؤن لوڈ کر کے انسٹال کرے گی۔
+      2) تمام ضروری پیکجز اور سیٹنگز خود تیار کرے گی۔
+      3) Desktop پر "PakSoft Clinic Management" کا شارٹ کٹ بنا دے گی۔
+      4) کلینک سافٹ ویئر کو براؤزر میں خود کھول دے گی:
+         http://localhost:3000
+  - پہلی بار کھلنے پر اپنا Admin Account بنائیں (یہ ڈیٹا آپ کے پی سی پر
+    محفوظ طریقے سے data\paksoft-clinic.sqlite میں محفوظ رہے گا)۔
+
+مرحلہ 3: اینڈرائیڈ موبائل اور دوسرے کمپیوٹرز پر چلائیں (Wi-Fi)
+  - پی سی اور اینڈرائیڈ موبائل کو ایک ہی Wi-Fi نیٹ ورک سے جوڑیں۔
+  - اگر موبائل پر لنک نہ کھلے تو صرف ایک بار اس فائل پر Right Click کر کے
+    "Run as administrator" کریں:
+      desktop\ALLOW-MOBILE-WIFI-FIREWALL.bat
+  - اب پی سی پر کلینک ایپ کے اندر Settings -> Network کھولیں۔
+  - وہاں دیے گئے QR Code کو اینڈرائیڈ موبائل کے کیمرہ سے اسکین کریں۔
+  - Chrome میں کھلنے کے بعد "Install App" یا مینو سے "Add to Home Screen"
+    دبائیں — یہ موبائل پر ایپ کی طرح انسٹال ہو جائے گی۔
+
+TV / LED ٹوکن ڈسپلے اسکرین:
+  - بڑی اسکرین پر فل اسکرین ٹوکن ڈسپلے کے لیے یہ فائل چلائیں:
+      desktop\START-TV-DISPLAY.bat
+  - یا براؤزر میں کھولیں: http://localhost:3000/display
+  - آواز (اردو اور انگریزی) ٹوکن نمبر + مریض کا نام + کمرہ نمبر + ڈاکٹر کا نام
+    خود بخود بول کر بتاتی ہے۔
+
+ڈیٹا بیک اپ (محفوظ طریقہ):
+  - کسی بھی وقت بیک اپ لینے کے لیے یہ فائل چلائیں:
+      desktop\BACKUP-DATABASE.bat
+  - یہ آپ کا کلینک ڈیٹابیس backups\ فولڈر میں تاریخ اور وقت کے ساتھ
+    محفوظ کر دے گی۔ USB پر کاپی کرنے سے مکمل سیفٹی رہے گی۔
+
+آئندہ روزانہ استعمال:
+  - صرف Desktop پر موجود "PakSoft Clinic Management" شارٹ کٹ پر
+    Double Click کریں۔ (دوبارہ انسٹال کرنے کی ضرورت نہیں!)
+
+----------------------------------------------------------------------
+  ENGLISH INSTRUCTIONS (3 SIMPLE STEPS)
+----------------------------------------------------------------------
+
+STEP 1: EXTRACT THE ZIP FILE
+  - Right-click the downloaded ZIP file and click "Extract All..."
+  - Save to a permanent folder such as C:\PakSoftClinic.
+  - Important: Do NOT run directly from inside the ZIP preview.
+
+STEP 2: INSTALL & LAUNCH ON WINDOWS PC (ONE CLICK)
+  - Double-click "INSTALL-AND-RUN.bat".
+  - On first run, it automatically:
+      1) Downloads & installs Node.js 22 LTS if missing/outdated.
+      2) Creates your local .env configuration and session secret.
+      3) Installs required npm packages (pre-built dist/ is included
+         for fast startup!).
+      4) Creates a Desktop shortcut ("PakSoft Clinic Management").
+      5) Opens the Clinic ERP in your browser at http://localhost:3000.
+  - Create your Admin account on the first launch screen.
+
+STEP 3: RUN ON ANDROID MOBILE & LAN PCs (SAME WI-FI)
+  - Connect your PC and Android phone to the same clinic Wi-Fi.
+  - If your phone cannot connect, right-click once:
+      desktop\ALLOW-MOBILE-WIFI-FIREWALL.bat -> Run as administrator
+  - On the PC, go to Settings -> Network and scan the QR code with
+    your Android phone camera.
+  - In Chrome, tap "Install App" (or menu -> Add to Home Screen) to
+    install it as an Android Web App (PWA) with offline support.
+
+INCLUDED UTILITY SCRIPTS (in desktop\ folder):
+  - Start-PakSoft-Clinic.bat        -> Start clinic server (same as root)
+  - Start-PakSoft-Clinic-Silent.vbs -> Silent launcher (no black console)
+  - Create-Desktop-Shortcut.bat     -> Recreate Desktop shortcut
+  - START-TV-DISPLAY.bat            -> Open fullscreen TV/LED Token Display
+  - ALLOW-MOBILE-WIFI-FIREWALL.bat  -> Allow Wi-Fi mobile access (Port 3000)
+  - BACKUP-DATABASE.bat             -> Save timestamped SQLite backup
+  - UNINSTALL-SHORTCUT.bat          -> Remove Desktop shortcut (keeps data)
+
+NOTES ABOUT NATIVE .EXE / .APK:
+  - This package provides a complete automated Windows PC launcher/installer
+    (.bat/.vbs) and an installable Android PWA (via Wi-Fi QR code).
+  - Your clinic database is stored locally in data\paksoft-clinic.sqlite
+    (never overwritten when updating code).
+
+Support / Brand: PakSoft Computers | MD Muhammad Kamran
+Email: paksoft497@gmail.com
+======================================================================
